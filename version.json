@@ -1,5 +1,5 @@
 {
-  "version": "2.0.0",
-  "build": "202612132345",
-  "notes": "Rivalo 2.0: solo + e − segnati dallo staff, ospiti e soprannomi. Tolti tornei, sfide e Admin."
+  "version": "2.1.0",
+  "build": "202612141627",
+  "notes": "Versione mobile: barra in basso, finestre a scorrimento, tasti più grandi; aggiornamento automatico."
 }
