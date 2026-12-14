@@ -1,5 +1,5 @@
 {
-  "version": "2.2.0",
-  "build": "202612141732",
-  "notes": "Match 1v1–4v4 (beta) con inviti, risultati, prove e decisioni dello staff; registro più leggibile."
+  "version": "2.2.1",
+  "build": "202612141748",
+  "notes": "Classifica: settimana e storico di tutte le settimane passate (tolto il totale)."
 }
